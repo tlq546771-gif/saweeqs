@@ -6,6 +6,7 @@
 <title>مزرعة سويق الشعير | حبوب من أرض الطائف</title>
 <meta name="description" content="مزرعة في الطائف تزرع الشعير البلدي وقمح النقرة، وتجهّز السويق (التلبينة) من الشعير. تابعوا الموسم وسجلوا اهتمامكم بالتوريد.">
 <meta name="theme-color" content="#16261c">
+<meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,8 +18,8 @@
   --straw:#f1e7c4;      /* قش */
   --awn:#d4a43a;        /* سفا الشعير */
   --awn-d:#8f6a14;
-  --ink:#1b2a20;
-  --mut:#56635a;
+  --ink:#08120b;
+  --mut:#3b4940;
   --line:#c9d0b5;
   --serif:'Amiri','Noto Naskh Arabic','Traditional Arabic',serif;
   --sans:'IBM Plex Sans Arabic','Noto Sans Arabic',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
@@ -30,7 +31,14 @@ img,svg{max-width:100%;display:block}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--awn);outline-offset:3px;border-radius:4px}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
-h1,h2,h3{font-family:var(--serif);line-height:1.35;font-weight:700}
+h1,h2,h3{font-family:var(--serif);line-height:1.35;font-weight:700;-webkit-text-stroke:.45px currentColor;paint-order:stroke fill}
+section h2,section h3,summary,.crop h3,.steps h3{color:var(--ink)}
+.hero h1,.hero h1 span,.supply h2,.supply h3{-webkit-text-stroke:0}
+.supply h2{color:#fff}
+.supply h3{color:var(--awn)}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--awn)}
+b,strong{font-weight:700}
 h2{font-size:clamp(1.9rem,5vw,2.9rem);margin-bottom:.8rem}
 p.lead{color:var(--mut);max-width:60ch;font-size:1.0625rem}
 section{padding:clamp(3.5rem,9vw,6.5rem) 0}
@@ -92,8 +100,8 @@ section{padding:clamp(3.5rem,9vw,6.5rem) 0}
 .crop:first-child{border-inline-start:0;padding-inline-start:0}
 .crop:last-child{padding-inline-end:0}
 .crop h3{font-size:1.9rem;margin:.9rem 0 .5rem}
-.crop p{color:#3d4a40;font-size:1rem}
-.tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:600;padding:.15rem .8rem;border-radius:999px;background:#fff8;border:1px solid rgba(27,42,32,.25)}
+.crop p{color:#1f2b23;font-size:1rem}
+.tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:600;padding:.2rem .9rem;border-radius:999px;background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 .tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,#6f8a4a)}
 .t-grow{--c:#5d8a3a}.t-start{--c:var(--awn)}.t-prep{--c:#b5654a}
 @media(max-width:820px){
@@ -119,11 +127,11 @@ section{padding:clamp(3.5rem,9vw,6.5rem) 0}
 
 /* التوريد */
 .supply{background:var(--field);color:#f1eedb}
-.supply p.lead{color:#cbd5c3}
+.supply p.lead{color:#e0e8d8}
 .chan{margin-top:2.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .chan div{border:1.5px solid rgba(212,164,58,.6);border-radius:18px;padding:1.5rem}
 .chan h3{font-size:1.5rem;color:var(--awn);margin-bottom:.4rem}
-.chan p{font-size:.98rem;color:#d3dccb}
+.chan p{font-size:.98rem;color:#e6edde}
 @media(max-width:820px){.chan{grid-template-columns:1fr}}
 
 /* التغذية */
@@ -134,29 +142,30 @@ summary{cursor:pointer;list-style:none;display:flex;justify-content:space-betwee
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-family:var(--sans);font-size:1.6rem;color:var(--awn-d);transition:transform .2s}
 details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 1.4rem;color:#34423a;max-width:68ch}
-.warn{margin-top:1.8rem;background:var(--straw);border-inline-start:5px solid var(--awn);padding:1.1rem 1.3rem;border-radius:10px;font-weight:500}
+details p{padding:0 0 1.4rem;color:#1f2b23;max-width:68ch}
+.warn{margin-top:1.8rem;background:var(--straw);color:var(--ink);border-inline-start:5px solid var(--awn-d);padding:1.1rem 1.3rem;border-radius:10px;font-weight:600}
 .refs{margin-top:2.5rem}
-.refs h3{font-size:1.3rem;margin-bottom:.6rem}
+.refs h3{font-size:1.3rem;margin-bottom:.6rem;color:var(--ink)}
 .refs ul{list-style:none;color:var(--mut);font-size:.98rem}
 .refs li{padding:.45rem 0;border-bottom:1px dashed var(--line)}
 .small{margin-top:1.5rem;font-size:.92rem;color:var(--mut)}
 
 /* الحديث */
 .hadith{background:var(--straw);text-align:center}
-.hadith blockquote{font-family:var(--serif);font-size:clamp(1.7rem,5.5vw,3rem);line-height:1.6;max-width:22em;margin:0 auto 1rem}
+.hadith blockquote{color:var(--ink);-webkit-text-stroke:.4px currentColor;font-family:var(--serif);font-size:clamp(1.7rem,5.5vw,3rem);line-height:1.6;max-width:22em;margin:0 auto 1rem}
 .hadith cite{display:block;font-style:normal;color:var(--mut);font-size:.98rem}
 .hadith .note{margin-top:1rem;font-size:.98rem;color:#3d4a40}
 
 /* الأسعار */
 .avail{padding:2rem 0;background:var(--awn);color:#1a1405}
 .avail .wrap{display:flex;gap:1rem 2rem;flex-wrap:wrap;align-items:baseline;justify-content:center;text-align:center}
-.avail b{font-family:var(--serif);font-size:1.5rem}
+.avail b{font-family:var(--serif);font-size:1.5rem;color:#0f0a00;-webkit-text-stroke:.4px #0f0a00}
+.avail span{color:#0f0a00;font-weight:500}
 
 /* النموذج */
 .reg .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
 form{display:grid;gap:1rem}
-label{display:grid;gap:.35rem;font-weight:500;font-size:.98rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:1rem;color:var(--ink)}
 input,select,textarea{font:inherit;padding:.75rem .9rem;min-height:48px;border-radius:10px;border:1.5px solid #9aa88a;background:#fff;color:var(--ink);width:100%}
 textarea{min-height:96px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:3px solid var(--awn);border-color:var(--awn-d)}
@@ -168,6 +177,30 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--awn);border-colo
 footer{background:var(--field);color:#cdd6c4;padding:2.2rem 0 2.5rem;font-size:.95rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem}
 footer b{font-family:var(--serif);font-size:1.25rem;color:#f3f0e0}
+
+
+/* ===== نسخة داكنة: النصوص الغامقة بالأبيض ===== */
+:root{color-scheme:dark;--ink:#ffffff;--mut:#d3dccb;--sprout:#18291f;--straw:#223a2b;--line:rgba(255,255,255,.22);--awn-d:#e6bb55}
+body{background:var(--sprout);color:#fff}
+h1,h2,h3,summary,b,strong,.hadith blockquote,label,.refs h3{color:#fff}
+.hero h1 span,.chan h3,.supply h3{color:var(--awn)}
+.ridge path{fill:#18291f}
+.crop{border-color:rgba(255,255,255,.25)}
+.crop-list{border-top-color:#fff}
+.crop p,details p,.about .side,.steps p{color:#e3eadb}
+.tag{background:var(--field);color:#fff;border-color:rgba(255,255,255,.7)}
+.warn{background:var(--straw);color:#fff;border-inline-start-color:var(--awn)}
+.avail{background:#6e500f;color:#fff}
+.avail b,.avail span{color:#fff;-webkit-text-stroke:0}
+.avail b{-webkit-text-stroke:.4px #fff}
+.steps::before{background:rgba(255,255,255,.3)}
+.steps li::before{background:var(--awn);color:#1a1405}
+.refs li{border-bottom-color:rgba(255,255,255,.2);color:#d3dccb}
+.small,.hadith cite,.hadith .note{color:#d3dccb}
+input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255,255,.5)}
+.msg{background:var(--field);border-color:var(--awn);color:#fff}
+.msg pre{color:#e3eadb}
+.btn.solid{color:#1a1405}
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -386,8 +419,8 @@ footer b{font-family:var(--serif);font-size:1.25rem;color:#f3f0e0}
 </footer>
 
 <script>
-/* إعداد التواصل: ضع رقم الواتساب بالصيغة الدولية بدون + (مثال: 9665XXXXXXXX) ليُفتح الطلب مباشرة. اتركه فارغا لعرض نص الرسالة للنسخ. */
-var WHATSAPP_NUMBER = "";
+/* رقم واتساب المستلم بالصيغة الدولية بدون + */
+var WHATSAPP_NUMBER = "966538375972";
 
 (function(){
   var b=document.getElementById('burger'), m=document.getElementById('menu');
@@ -403,29 +436,42 @@ var WHATSAPP_NUMBER = "";
   var f=document.getElementById('form'), box=document.getElementById('msg');
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    var d=new FormData(f), name=(d.get('name')||'').trim(), phone=(d.get('phone')||'').trim();
+    var d=new FormData(f);
+    var name=(d.get('name')||'').trim(),
+        type=d.get('type'),
+        crop=d.get('crop'),
+        phone=(d.get('phone')||'').trim(),
+        note=(d.get('note')||'').trim();
+
     if(!name||!phone){
       box.className='msg show';
       box.textContent='أدخل الاسم ورقم الجوال لإكمال الطلب.';
       (name?f.phone:f.name).focus();
       return;
     }
-    var text='طلب تسجيل اهتمام - مزرعة سويق الشعير\n'+
-      'الاسم: '+name+'\nالصفة: '+d.get('type')+'\nالمحصول: '+d.get('crop')+
-      '\nالجوال: '+phone+((d.get('note')||'').trim()?'\nملاحظات: '+d.get('note').trim():'');
-    if(WHATSAPP_NUMBER){
-      window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text),'_blank','noopener');
-      box.className='msg show';
-      box.textContent='فتحنا لك المحادثة، أرسل الرسالة لإكمال التسجيل.';
-      return;
-    }
+
+    var text=
+      'السلام عليكم ورحمة الله،\n'+
+      'طلب تسجيل اهتمام - مزرعة سويق الشعير\n'+
+      '━━━━━━━━━━\n'+
+      '👤 الاسم: '+name+'\n'+
+      '🏷️ الصفة: '+type+'\n'+
+      '🌾 المحصول المهتم به: '+crop+'\n'+
+      '📱 رقم الجوال: '+phone+'\n'+
+      '📝 الملاحظات: '+(note||'لا يوجد')+'\n'+
+      '━━━━━━━━━━\n'+
+      'أرجو التواصل معي عند فتح الطلبات. شكرا لكم.';
+
+    var url='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
+    var w=window.open(url,'_blank','noopener');
+
     box.className='msg show';
-    box.innerHTML='<b>تم تجهيز طلبك.</b><pre></pre><button type="button" class="btn ghost" style="color:var(--awn-d);border-color:var(--awn-d)">نسخ الرسالة</button>';
-    box.querySelector('pre').textContent=text;
-    box.querySelector('button').addEventListener('click',function(ev){
-      var t=ev.currentTarget;
-      (navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(function(){t.textContent='تم النسخ';},function(){t.textContent='انسخ النص يدويا';});
-    });
+    box.innerHTML='<b>تم تجهيز طلبك.</b><p style="margin-top:.4rem">فتحنا لك واتساب، اضغط إرسال داخل المحادثة لإكمال التسجيل. إن لم تُفتح النافذة فاستخدم الرابط التالي:</p>'+
+      '<a class="btn ghost" style="margin-top:.8rem" target="_blank" rel="noopener"></a>';
+    var link=box.querySelector('a');
+    link.href=url;
+    link.textContent='فتح واتساب وإرسال الطلب';
+    if(!w){link.focus();}
   });
 })();
 </script>
