@@ -51,3 +51,569 @@ a{color:inherit}
 .wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
 h1,h2,h3{font-family:var(--serif);line-height:1.35;font-weight:700;-webkit-text-stroke:.45px currentColor;paint-order:stroke fill}
 section h2,section h3,summary,.crop h3,.steps h3{color:var(--ink)}
+.hero h1,.hero h1 span,.supply h2,.supply h3{-webkit-text-stroke:0}
+.supply h2{color:#fff}
+.supply h3{color:var(--awn)}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--awn)}
+b,strong{font-weight:700}
+h2{font-size:clamp(1.9rem,5vw,2.9rem);margin-bottom:.8rem}
+p.lead{color:var(--mut);max-width:60ch;font-size:1.0625rem}
+section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;font-family:var(--sans);font-size:1rem;border:2px solid var(--awn);cursor:pointer;transition:background .2s,color .2s}
+.btn.solid{background:var(--awn);color:#1a1405}
+.btn.solid:hover{background:#e2b653}
+.btn.ghost{color:var(--awn);background:transparent}
+.btn.ghost:hover{background:rgba(212,164,58,.14)}
+
+/* شريط التنقل */
+.nav{position:sticky;top:0;z-index:50;background:rgba(22,38,28,.94);backdrop-filter:blur(8px);color:#f3f0e0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:1.2rem}
+.brand i{width:34px;height:34px;border:1.5px solid var(--awn);border-radius:50%;display:grid;place-items:center;color:var(--awn);font-style:normal;font-size:1.15rem}
+.menu{display:flex;gap:1.4rem;list-style:none;font-size:.95rem}
+.menu a{text-decoration:none;opacity:.85;padding:.4rem 0}
+.menu a:hover{opacity:1;color:var(--awn)}
+.burger{display:none;background:none;border:1.5px solid rgba(255,255,255,.35);color:#fff;width:46px;height:46px;border-radius:10px;cursor:pointer}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:#fff;margin:auto;position:relative;content:""}
+.burger span::before{position:absolute;top:-6px}
+.burger span::after{position:absolute;top:6px}
+@media(max-width:920px){
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:62px;inset-inline:0;background:var(--field);flex-direction:column;gap:0;padding:.5rem 1.25rem 1.2rem;border-top:1px solid rgba(255,255,255,.12)}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:1.05rem}
+}
+
+/* الواجهة */
+.hero{background:var(--field);color:#f5f1de;padding:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;min-height:min(86vh,720px);padding-block:3.5rem 5rem}
+.hero small{color:var(--awn);font-weight:500;font-size:1rem;display:block;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.5rem,8vw,4.8rem);line-height:1.25;margin-bottom:1.3rem}
+.hero h1 span{display:block;color:var(--awn)}
+.hero p{color:#d8dfcf;max-width:52ch;margin-bottom:2rem;font-size:1.1rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.ears{justify-self:center;width:min(100%,380px);color:var(--awn)}
+.ears .e{transform-origin:50% 100%;transform-box:fill-box;animation:sway 2.4s ease-out 1 both}
+.ears .e:nth-child(2){animation-delay:.15s}
+.ears .e:nth-child(3){animation-delay:.3s}
+@keyframes sway{0%{transform:rotate(-5deg)}60%{transform:rotate(2deg)}100%{transform:rotate(0)}}
+.ridge{position:absolute;inset-inline:0;bottom:-1px;height:70px;width:100%}
+@media(max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-block:2.5rem 5rem}
+  .ears{order:-1;width:170px;justify-self:start}
+  .cta .btn{flex:1 1 auto}
+}
+
+/* عن المزرعة */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.about .side{border-inline-start:3px solid var(--awn);padding-inline-start:1.4rem;font-size:1.05rem}
+.about .side p+p{margin-top:1rem}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+
+/* المحاصيل */
+.crops{background:var(--straw)}
+.crop-list{margin-top:2.5rem;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.crop{padding:1.6rem 1.4rem;border-inline-start:1px solid rgba(27,42,32,.25)}
+.crop:first-child{border-inline-start:0;padding-inline-start:0}
+.crop:last-child{padding-inline-end:0}
+.crop h3{font-size:1.9rem;margin:.9rem 0 .5rem}
+.crop p{color:#1f2b23;font-size:1rem}
+.tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:600;padding:.2rem .9rem;border-radius:999px;background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,#6f8a4a)}
+.t-grow{--c:#5d8a3a}.t-start{--c:var(--awn)}.t-prep{--c:#b5654a}
+@media(max-width:820px){
+  .crop-list{grid-template-columns:1fr}
+  .crop,.crop:first-child,.crop:last-child{border-inline-start:0;padding-inline:0;border-bottom:1px solid rgba(27,42,32,.25)}
+  .crop:last-child{border-bottom:0}
+}
+
+/* المراحل */
+.steps{list-style:none;margin-top:2.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:22px;inset-inline:22px;height:2px;background:var(--line)}
+.steps li{position:relative;counter-increment:s;padding-top:3.4rem}
+.steps li::before{content:counter(s);position:absolute;top:0;inset-inline-start:0;width:46px;height:46px;border-radius:50%;background:var(--field);color:var(--awn);display:grid;place-items:center;font-family:var(--serif);font-size:1.4rem;font-weight:700}
+.steps h3{font-size:1.4rem;margin-bottom:.3rem}
+.steps p{color:var(--mut);font-size:.98rem}
+.sub-h{font-size:clamp(1.5rem,4vw,2rem);margin-top:3.5rem}
+@media(max-width:820px){
+  .steps{grid-template-columns:1fr;gap:0}
+  .steps::before{top:23px;bottom:23px;height:auto;width:2px;inset-inline:auto;inset-inline-start:22px}
+  .steps li{padding:0 4rem 1.8rem 0}
+  .steps li:last-child{padding-bottom:0}
+  .steps li::before{inset-inline-start:0}
+}
+
+/* التوريد */
+.supply{background:var(--field);color:#f1eedb}
+.supply p.lead{color:#e0e8d8}
+.chan{margin-top:2.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.chan div{border:1.5px solid rgba(212,164,58,.6);border-radius:18px;padding:1.5rem}
+.chan h3{font-size:1.5rem;color:var(--awn);margin-bottom:.4rem}
+.chan p{font-size:.98rem;color:#e6edde}
+@media(max-width:820px){.chan{grid-template-columns:1fr}}
+
+/* زيارة المزرعة */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.hours{margin:1.6rem 0;display:flex;align-items:center;gap:1rem;border:2px solid var(--awn);border-radius:18px;padding:1.1rem 1.3rem;width:fit-content;max-width:100%}
+.hours .clock{width:52px;height:52px;flex:none;border-radius:50%;background:var(--awn);color:#1a1405;display:grid;place-items:center}
+.hours b{display:block;font-family:var(--serif);font-size:1.7rem;line-height:1.3}
+.hours span{font-size:.95rem}
+.vsteps{list-style:none;counter-reset:v;display:grid;gap:.9rem;margin-top:1rem}
+.vsteps li{counter-increment:v;display:flex;gap:.8rem;align-items:flex-start}
+.vsteps li::before{content:counter(v);flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--awn);color:var(--awn);display:grid;place-items:center;font-weight:600;font-size:.95rem;margin-top:.15rem}
+.map-box{grid-column:1/-1;margin-top:1rem;border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
+.map-box iframe{display:block;width:100%;height:340px;border:0}
+.map-box .map-empty{padding:1.4rem;text-align:center}
+.map-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;padding:1rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}.map-box iframe{height:260px}}
+@media(max-width:420px){.row2{grid-template-columns:1fr}}
+
+/* السويق والتلبينة */
+.guide .wrap{max-width:860px}
+.acc{margin-top:2rem;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;font-family:var(--serif);font-size:1.45rem;font-weight:700;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-size:1.6rem;color:var(--awn-d);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 1.4rem;color:#1f2b23;max-width:68ch}
+.warn{margin-top:1.8rem;background:var(--straw);color:var(--ink);border-inline-start:5px solid var(--awn-d);padding:1.1rem 1.3rem;border-radius:10px;font-weight:600}
+.small{margin-top:1.5rem;font-size:.92rem;color:var(--mut)}
+
+/* التوفر */
+.avail{padding:2rem 0;background:var(--awn);color:#1a1405}
+.avail .wrap{display:flex;gap:1rem 2rem;flex-wrap:wrap;align-items:baseline;justify-content:center;text-align:center}
+.avail b{font-family:var(--serif);font-size:1.5rem}
+
+/* النماذج */
+.reg .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:1rem;color:var(--ink)}
+label small{font-weight:400;opacity:.8}
+input,select,textarea{font:inherit;padding:.75rem .9rem;min-height:48px;border-radius:10px;border:1.5px solid #9aa88a;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--awn);border-color:var(--awn-d)}
+.msg{display:none;background:#fff;border:1.5px solid var(--awn-d);border-radius:12px;padding:1rem 1.2rem;margin-top:1rem}
+.msg.show{display:block}
+.privacy{font-size:.9rem;color:var(--mut);margin-top:.2rem}
+@media(max-width:820px){.reg .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--field);color:#cdd6c4;padding:2.2rem 0 2.5rem;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem}
+footer b{font-family:var(--serif);font-size:1.25rem;color:#f3f0e0}
+footer a{color:var(--awn)}
+
+/* ===== النسخة الداكنة ===== */
+:root{color-scheme:dark;--ink:#ffffff;--mut:#d3dccb;--sprout:#18291f;--straw:#223a2b;--line:rgba(255,255,255,.22);--awn-d:#e6bb55}
+body{background:var(--sprout);color:#fff}
+h1,h2,h3,summary,b,strong,label{color:#fff}
+.hero h1 span,.chan h3,.supply h3{color:var(--awn)}
+.ridge path{fill:#18291f}
+.crop{border-color:rgba(255,255,255,.25)}
+.crop-list{border-top-color:#fff}
+.crop p,details p,.about .side,.steps p{color:#e3eadb}
+.tag{background:var(--field);color:#fff;border-color:rgba(255,255,255,.7)}
+.warn{background:var(--straw);color:#fff;border-inline-start-color:var(--awn)}
+.avail{background:#6e500f;color:#fff}
+.avail b,.avail span{color:#fff;-webkit-text-stroke:0}
+.steps::before{background:rgba(255,255,255,.3)}
+.steps li::before{background:var(--awn);color:#1a1405}
+.small,.privacy{color:#d3dccb}
+.hours .clock svg{color:#1a1405}
+input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255,255,.5)}
+.msg{background:var(--field);border-color:var(--awn);color:#fff}
+.btn.solid{color:#1a1405}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ears .e{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><i>س</i><span>مزرعة سويق الشعير</span></a>
+    <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#about">عن المزرعة</a></li>
+      <li><a href="#crops">محاصيلنا</a></li>
+      <li><a href="#process">من الحقل</a></li>
+      <li><a href="#visit">زيارة المزرعة</a></li>
+      <li><a href="#supply">للتجار والمطاحن</a></li>
+      <li><a href="#guide">السويق والتلبينة</a></li>
+      <li><a href="#register">سجّل اهتمامك</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <small>محاصيل محلية من أرض الطائف</small>
+      <h1 id="h-hero">حبوب من أرض الطائف،<span>لموائد تعرف الطيب.</span></h1>
+      <p>نزرع الشعير البلدي وقمح النقرة في مزرعتنا قرب الطائف، ونجهّز سويق الشعير الأخضر بالطريقة التي يعرفها أهل المنطقة: حصاد وهو أخضر، ثم سلق وتجفيف في الظل. تابعوا موسمنا، أو تعالوا شوفوا المزرعة بأنفسكم.</p>
+      <div class="cta">
+        <a class="btn solid" href="#register">سجّل اهتمامك</a>
+        <a class="btn ghost" href="#visit">زُر المزرعة</a>
+      </div>
+    </div>
+    <svg class="ears" viewBox="0 0 240 360" role="img" aria-label="رسم لسنابل شعير">
+      <defs>
+        <g id="ear" fill="currentColor" stroke="currentColor" stroke-linecap="round">
+          <path d="M0 0V-200" stroke-width="3" fill="none"/>
+          <g id="lv">
+            <ellipse cx="-7" cy="-150" rx="4" ry="11" transform="rotate(-18 -7 -150)" stroke="none"/>
+            <ellipse cx="7" cy="-150" rx="4" ry="11" transform="rotate(18 7 -150)" stroke="none"/>
+            <path d="M-9 -160L-26 -205M9 -160L26 -205" stroke-width="1.2" fill="none"/>
+          </g>
+          <use href="#lv" y="-14"/><use href="#lv" y="-28"/><use href="#lv" y="-42"/>
+          <use href="#lv" y="-56"/><use href="#lv" y="-70"/><use href="#lv" y="-84"/>
+          <path d="M0 -245V-290" stroke-width="1.2" fill="none"/>
+        </g>
+      </defs>
+      <g transform="translate(120 360)">
+        <g class="e"><use href="#ear" transform="translate(-70 0) scale(.85)"/></g>
+        <g class="e"><use href="#ear" transform="translate(0 0) scale(1.05)"/></g>
+        <g class="e"><use href="#ear" transform="translate(72 0) scale(.9)"/></g>
+      </g>
+    </svg>
+  </div>
+  <svg class="ridge" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V38L140 12L300 44L470 8L650 40L840 14L1010 42L1200 20V70Z" fill="#e6ebd6"/></svg>
+</section>
+
+<section class="about" id="about" aria-labelledby="h-about">
+  <div class="wrap">
+    <div>
+      <h2 id="h-about">من مزرعة سويق الشعير، نزرع طعم الطائف.</h2>
+      <p class="lead">في مزرعة شويحط قرب الطائف نزرع محاصيل الحبوب ونتابعها مرحلة مرحلة: تهيئة الأرض، البذر، الري، ثم الحصاد والتجهيز. جودة المنتج تبدأ من العناية بالتفاصيل قبل أن تصل الحبة إلى يد المشتري.</p>
+    </div>
+    <div class="side">
+      <p>نزرع الشعير البلدي، وبدأنا زراعة قمح النقرة المعروف محليًا بالبر. ونخصص جزءًا من الشعير لتجهيز السويق الأخضر.</p>
+      <p>نشارككم رحلة الموسم بوضوح، ونحدد الكميات والأسعار بعد معرفة حصادنا الفعلي.</p>
+    </div>
+  </div>
+</section>
+
+<section class="crops" id="crops" aria-labelledby="h-crops">
+  <div class="wrap">
+    <h2 id="h-crops">ثلاثة محاصيل، وحكاية واحدة</h2>
+    <p class="lead">نهيّئ كل محصول للبيع والتوريد بعد الحصاد، ونوضح المصدر والكمية والوزن قبل فتح الطلب.</p>
+    <div class="crop-list">
+      <article class="crop">
+        <span class="tag t-prep">قيد التجهيز</span>
+        <h3>سويق الشعير الأخضر</h3>
+        <p>شعير بلدي نحصده وهو أخضر قبل أن تجمد حبته، ثم نسلقه وننشره في الظل ونقلّبه حتى يجف. هذه طريقة الطائف المعروفة في تجهيز السويق. نعلن شكل الطرح والتعبئة بعد الحصاد.</p>
+      </article>
+      <article class="crop">
+        <span class="tag t-grow">ينمو في الحقل</span>
+        <h3>الشعير البلدي</h3>
+        <p>حبوب شعير من مزرعتنا نتابعها من الإنبات حتى الحصاد. بعد الفرز نعلن الكمية المتاحة والتعبئة المناسبة للأفراد والتوريد.</p>
+      </article>
+      <article class="crop">
+        <span class="tag t-start">بداية الموسم</span>
+        <h3>قمح النقرة (البر)</h3>
+        <p>قمح محلي بدأنا زراعته في مزرعتنا. نتابع أداءه في أرضنا، وبعد الحصاد نعرّفكم على الحبة ونتائج الفرز والاستخدامات المناسبة.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" aria-labelledby="h-proc">
+  <div class="wrap">
+    <h2 id="h-proc">نعرف محصولنا، لأننا نتابع كل مرحلة.</h2>
+    <p class="lead">من تهيئة الأرض حتى الحصاد، نوثّق الخطوات التي تصنع فرقًا في جودة المحصول.</p>
+    <ol class="steps">
+      <li><h3>تهيئة الأرض</h3><p>حراثة وتجهيز الأحواض بما يلائم الزراعة والري.</p></li>
+      <li><h3>البذر والإنبات</h3><p>اختيار البذور ومتابعة الإنبات في بداية الموسم.</p></li>
+      <li><h3>الري ومتابعة النمو</h3><p>متابعة مراحل النمو وفق حالة الأرض والطقس.</p></li>
+      <li><h3>الحصاد والفرز</h3><p>تحديد وقت الحصاد وطرق الفرز والتعبئة حسب حالة المحصول.</p></li>
+    </ol>
+
+    <h3 class="sub-h">كيف نجهّز السويق الأخضر؟</h3>
+    <ol class="steps">
+      <li><h3>الحصاد وهو أخضر</h3><p>نحصد الشعير مبكرًا وحبته ما زالت لبنية طرية، قبل أن تجمد وتصفرّ.</p></li>
+      <li><h3>السلق</h3><p>نسلق الحب بالماء حتى ينضج، وهي الخطوة التي تعطي السويق طعمه المعروف.</p></li>
+      <li><h3>النشر في الظل</h3><p>ننشره في الظل بعيدًا عن الشمس المباشرة ليحافظ على لونه المائل للأخضر.</p></li>
+      <li><h3>التقليب حتى يجف</h3><p>نقلّبه باستمرار حتى يجف تمامًا، ثم نجمعه للتعبئة.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="visit" id="visit" style="background:var(--straw)" aria-labelledby="h-visit">
+  <div class="wrap">
+    <div>
+      <h2 id="h-visit">تعال شوف المزرعة بنفسك</h2>
+      <p class="lead">اللي يحب يشوف الحقل ويعرف من وين يجي محصوله، حيّاه الله. نستقبل الزوار خلال أوقات العمل بتنسيق مسبق، عشان نكون موجودين ونستقبلك صح.</p>
+      <div class="hours">
+        <span class="clock" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><b>3:00 – 5:00 مساءً</b><span>أوقات الزيارة · بموعد مسبق</span></div>
+      </div>
+      <ol class="vsteps">
+        <li>اختر اليوم والوقت المناسب لك من النموذج.</li>
+        <li>نرد عليك في واتساب ونؤكد الموعد.</li>
+        <li>توجّه للمزرعة من زر الموقع تحت في الموعد المتفق عليه.</li>
+      </ol>
+    </div>
+    <div>
+      <form id="visitForm" novalidate>
+        <label>الاسم
+          <input name="name" required autocomplete="name">
+        </label>
+        <div class="row2">
+          <label>اليوم المفضل
+            <select name="date" id="vDate" required></select>
+          </label>
+          <label>الوقت
+            <select name="time" required>
+              <option value="3:00">3:00 مساءً</option>
+              <option value="3:30">3:30 مساءً</option>
+              <option value="4:00">4:00 مساءً</option>
+              <option value="4:30">4:30 مساءً</option>
+            </select>
+          </label>
+        </div>
+        <label>عدد الزوار
+          <input name="count" type="number" min="1" max="50" value="1" inputmode="numeric">
+        </label>
+        <label>ملاحظات <small>(اختياري)</small>
+          <textarea name="note" placeholder="مثال: زيارة عائلية، أو تاجر حاب يشوف المحصول"></textarea>
+        </label>
+        <button class="btn solid" type="submit">احجز موعد الزيارة عبر واتساب</button>
+        <p class="privacy">بياناتك تُرسل في رسالة واتساب منك إلينا مباشرة، ولا تُحفظ في الموقع.</p>
+      </form>
+      <div class="msg" id="visitMsg" role="status" aria-live="polite"></div>
+    </div>
+
+    <div class="map-box" id="mapBox">
+      <div class="map-empty" id="mapEmpty">نرسل لك موقع المزرعة على واتساب عند تأكيد الزيارة.</div>
+      <div class="map-actions" id="mapActions" hidden>
+        <a class="btn solid" id="mapBtn" target="_blank" rel="noopener">افتح موقع المزرعة في الخرائط</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="supply" id="supply" aria-labelledby="h-supply">
+  <div class="wrap">
+    <h2 id="h-supply">محصول واحد، وثلاث فرص للتوريد</h2>
+    <p class="lead">نرتب الطرح بحسب نتيجة الموسم واحتياج كل قناة. يسعدنا التعرف إلى المطاحن ومنافذ البيع المهتمة قبل فتح الطلبات.</p>
+    <div class="chan">
+      <div><h3>السوق والمزاد</h3><p>طرح دفعات مناسبة، مع تحديد السعر وفق جودة الحبوب وحركة السوق.</p></div>
+      <div><h3>المطاحن والتجار</h3><p>توريد للمطاحن وتجار الحبوب ومنافذ البيع، مع إمكانية معاينة المحصول في المزرعة.</p></div>
+      <div><h3>الطلب المباشر</h3><p>للأفراد والبيوت، مع توضيح المنتج والوزن والسعر قبل اعتماد الطلب.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="avail">
+  <div class="wrap"><b>التوفر والأسعار</b><span>تُعلن بعد اكتمال الحصاد وتقييم جودة المحصول والكميات الفعلية.</span></div>
+</div>
+
+<section class="guide" id="guide" aria-labelledby="h-guide">
+  <div class="wrap">
+    <h2 id="h-guide">السويق والتلبينة: وش الفرق؟</h2>
+    <p class="lead">الاسمان يختلطان كثيرًا، لكن لكل واحد معنى مختلف.</p>
+    <div class="acc">
+      <details open>
+        <summary>السويق عندنا</summary>
+        <p>شعير يُحصد وهو أخضر، ثم يُسلق ويُجفف في الظل مع التقليب. يُعرف في الطائف أيضًا باسم «المطبوخ»، ولونه مائل للأخضر وطعمه مختلف عن الشعير الناضج.</p>
+      </details>
+      <details>
+        <summary>التلبينة</summary>
+        <p>طبق يُطبخ من دقيق الشعير مع الماء أو الحليب حتى يصير قوامه مثل اللبن، ومنه جاء اسمها. التلبينة طريقة تحضير، أما السويق فمنتج من الحب نفسه.</p>
+      </details>
+      <details>
+        <summary>كيف يُحضّر السويق؟</summary>
+        <p>الطريقة المعروفة: يُطحن السويق، ثم يُصب عليه ماء مغلي مع التحريك حتى يتماسك، ويُضاف له سمن أو عسل حسب الرغبة.</p>
+      </details>
+    </div>
+    <p class="warn" role="note">تنبيه غذائي: الشعير يحتوي على الغلوتين، لذلك لا يناسب المصابين بالداء الزلاقي (السيلياك).</p>
+    <p class="small">الأسعار والأحجام والكميات تحدد بعد الحصاد والفرز.</p>
+  </div>
+</section>
+
+<section class="reg" id="register" style="background:var(--straw)" aria-labelledby="h-reg">
+  <div class="wrap">
+    <div>
+      <h2 id="h-reg">سجّل اهتمامك قبل فتح الطلبات</h2>
+      <p class="lead">اترك بياناتك ونتواصل معك عند اكتمال الحصاد وإعلان الكميات والأسعار. التسجيل لا يعني التزامًا بالشراء، ولا حجز كمية مضمونة.</p>
+    </div>
+    <div>
+      <form id="form" novalidate>
+        <label>الاسم
+          <input name="name" required autocomplete="name">
+        </label>
+        <label>المدينة
+          <input name="city" required autocomplete="address-level2">
+        </label>
+        <label>صفتك
+          <select name="type">
+            <option>مشترٍ فرد</option>
+            <option>مطحنة</option>
+            <option>تاجر حبوب</option>
+            <option>متجر أو منفذ بيع</option>
+          </select>
+        </label>
+        <label>المنتج المهتم به
+          <select name="crop">
+            <option>سويق الشعير الأخضر</option>
+            <option>الشعير البلدي</option>
+            <option>قمح النقرة (البر)</option>
+            <option>أكثر من منتج</option>
+          </select>
+        </label>
+        <label>الكمية التقريبية <small>(اختياري)</small>
+          <input name="qty" placeholder="مثال: 5 كيلو، أو 20 كيس">
+        </label>
+        <label>ملاحظات <small>(اختياري)</small>
+          <textarea name="note"></textarea>
+        </label>
+        <button class="btn solid" type="submit">أرسل طلب التسجيل عبر واتساب</button>
+        <p class="privacy">بياناتك تُرسل في رسالة واتساب منك إلينا مباشرة، ولا تُحفظ في الموقع، ونستخدمها فقط للتواصل معك بخصوص طلبك.</p>
+      </form>
+      <div class="msg" id="msg" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>مزرعة سويق الشعير</b><br>مزرعة شويحط · الطائف<br>الزيارة: 3 – 5 مساءً بموعد مسبق</div>
+    <div><a href="https://maps.app.goo.gl/r35oz6xLFSjVAL4t7" target="_blank" rel="noopener">موقع المزرعة على الخريطة</a><br>© <span id="yr">2026</span> مزرعة سويق الشعير</div>
+  </div>
+</footer>
+
+<script>
+/* ===== الإعدادات: عدّل هنا فقط ===== */
+var WHATSAPP_NUMBER = "966538375972";   /* رقم واتساب بالصيغة الدولية بدون + */
+var FARM_MAP_URL    = "https://maps.app.goo.gl/r35oz6xLFSjVAL4t7";             /* رابط موقع المزرعة من قوقل ماب */
+var FARM_LAT        = "";               /* خط العرض، مثال: 21.123456 */
+var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456 */
+/* =================================== */
+
+(function(){
+  var b=document.getElementById('burger'), m=document.getElementById('menu');
+  b.addEventListener('click',function(){
+    var o=m.classList.toggle('open');
+    b.setAttribute('aria-expanded',o);
+  });
+  m.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  /* الخريطة */
+  var mapBox=document.getElementById('mapBox'), mapEmpty=document.getElementById('mapEmpty'),
+      mapActions=document.getElementById('mapActions'), mapBtn=document.getElementById('mapBtn');
+  var hasCoords = FARM_LAT && FARM_LNG;
+  var mapLink = FARM_MAP_URL || (hasCoords ? 'https://www.google.com/maps?q='+FARM_LAT+','+FARM_LNG : '');
+  if(mapLink){
+    mapEmpty.hidden=true;
+    mapActions.hidden=false;
+    mapBtn.href=mapLink;
+    if(hasCoords){
+      var fr=document.createElement('iframe');
+      fr.src='https://www.google.com/maps?q='+FARM_LAT+','+FARM_LNG+'&z=15&output=embed';
+      fr.title='موقع مزرعة سويق الشعير على الخريطة';
+      fr.loading='lazy';
+      fr.referrerPolicy='no-referrer-when-downgrade';
+      mapBox.insertBefore(fr,mapActions);
+    }
+  }
+
+  /* قائمة الأيام: الأيام الـ14 القادمة (يبدأ من بكرة إذا فات وقت الزيارة اليوم) */
+  var vDate=document.getElementById('vDate');
+  var now=new Date();
+  var start=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  if(now.getHours()*60+now.getMinutes() > 16*60+30) start.setDate(start.getDate()+1);
+  var ph=document.createElement('option');
+  ph.value=''; ph.textContent='اختر اليوم'; ph.disabled=true; ph.selected=true;
+  vDate.appendChild(ph);
+  for(var i=0;i<14;i++){
+    var dt=new Date(start); dt.setDate(start.getDate()+i);
+    var o=document.createElement('option');
+    o.value=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+    o.textContent=dt.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',day:'numeric',month:'long'});
+    vDate.appendChild(o);
+  }
+
+  function openWA(text, box, okTitle){
+    var url='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
+    box.className='msg show';
+    box.innerHTML='<b></b><p style="margin-top:.4rem">نحوّلك الآن إلى واتساب. اضغط «إرسال» داخل المحادثة عشان يوصلنا طلبك. إذا ما انفتح واتساب، اضغط الزر:</p>'+
+      '<a class="btn ghost" style="margin-top:.8rem"></a>';
+    box.querySelector('b').textContent=okTitle;
+    var link=box.querySelector('a');
+    link.href=url;
+    link.textContent='فتح واتساب وإرسال الطلب';
+    box.scrollIntoView({behavior:'smooth',block:'center'});
+    setTimeout(function(){ window.location.href=url; },400);
+  }
+  function err(box,txt,field){
+    box.className='msg show';
+    box.textContent=txt;
+    box.scrollIntoView({behavior:'smooth',block:'center'});
+    if(field && field.focus) field.focus();
+  }
+
+  /* نموذج تسجيل الاهتمام */
+  var f=document.getElementById('form'), box=document.getElementById('msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f);
+    var name=(d.get('name')||'').trim(), city=(d.get('city')||'').trim(),
+        qty=(d.get('qty')||'').trim(), note=(d.get('note')||'').trim();
+    if(!name) return err(box,'اكتب اسمك لإكمال الطلب.',f.elements['name']);
+    if(!city) return err(box,'اكتب مدينتك لإكمال الطلب.',f.elements['city']);
+
+    var text=
+      'السلام عليكم،\n'+
+      'طلب تسجيل اهتمام - مزرعة سويق الشعير\n'+
+      '━━━━━━━━━━\n'+
+      'الاسم: '+name+'\n'+
+      'المدينة: '+city+'\n'+
+      'الصفة: '+d.get('type')+'\n'+
+      'المنتج: '+d.get('crop')+'\n'+
+      'الكمية التقريبية: '+(qty||'غير محددة')+'\n'+
+      'ملاحظات: '+(note||'لا يوجد')+'\n'+
+      '━━━━━━━━━━\n'+
+      'أرجو التواصل معي عند فتح الطلبات.';
+    openWA(text, box, 'تم تجهيز رسالتك.');
+  });
+
+  /* نموذج حجز الزيارة */
+  var vf=document.getElementById('visitForm'), vbox=document.getElementById('visitMsg');
+  vf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(vf);
+    var name=(d.get('name')||'').trim(), date=d.get('date')||'', time=d.get('time')||'',
+        count=d.get('count')||'1', note=(d.get('note')||'').trim();
+    if(!name) return err(vbox,'اكتب اسمك لحجز الزيارة.',vf.elements['name']);
+    if(!date) return err(vbox,'اختر اليوم المفضل للزيارة.',vDate);
+    var dayLabel=vDate.options[vDate.selectedIndex].textContent;
+    var text=
+      'السلام عليكم،\n'+
+      'طلب زيارة - مزرعة سويق الشعير\n'+
+      '━━━━━━━━━━\n'+
+      'الاسم: '+name+'\n'+
+      'اليوم: '+dayLabel+' ('+date+')\n'+
+      'الوقت: '+time+' مساءً\n'+
+      'عدد الزوار: '+count+'\n'+
+      'ملاحظات: '+(note||'لا يوجد')+'\n'+
+      '━━━━━━━━━━\n'+
+      'أرجو تأكيد الموعد.';
+    openWA(text, vbox, 'تم تجهيز طلب الزيارة.');
+  });
+})();
+</script>
+</body>
+</html>
