@@ -386,6 +386,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
         </label>
         <button class="btn solid" type="submit">احجز موعد الزيارة عبر واتساب</button>
         <p class="privacy">بياناتك تُرسل في رسالة واتساب منك إلينا مباشرة، ولا تُحفظ في الموقع.</p>
+        <p class="privacy" style="margin-top:.6rem">عندك سؤال قبل؟ كلّم <b>راشد</b>، مساعدنا الصوتي، من الزر اللي في زاوية الشاشة.</p>
       </form>
       <div class="msg" id="visitMsg" role="status" aria-live="polite"></div>
     </div>
@@ -476,6 +477,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
         </label>
         <button class="btn solid" type="submit">أرسل طلب التسجيل عبر واتساب</button>
         <p class="privacy">بياناتك تُرسل في رسالة واتساب منك إلينا مباشرة، ولا تُحفظ في الموقع، ونستخدمها فقط للتواصل معك بخصوص طلبك.</p>
+        <p class="privacy" style="margin-top:.6rem">عندك سؤال قبل؟ كلّم <b>راشد</b>، مساعدنا الصوتي، من الزر اللي في زاوية الشاشة.</p>
       </form>
       <div class="msg" id="msg" role="status" aria-live="polite"></div>
     </div>
@@ -614,8 +616,12 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
   });
 })();
 </script>
-<!-- وكيل المحادثة الصوتي: راشد (ElevenLabs) -->
-<elevenlabs-convai agent-id="agent_0401m9tsgkr6e8evf2drbv56xp9p" avatar-image-url="https://www.saweeqs.com/rashid.png"></elevenlabs-convai>
+<!-- راشد: المساعد الصوتي للمزرعة (ElevenLabs) -->
+<elevenlabs-convai agent-id="agent_0401m9tsgkr6e8evf2drbv56xp9p"
+  avatar-orb-color-1="#d4a43a"
+  avatar-orb-color-2="#16261c"
+  action-text="اسأل راشد عن السويق والزيارة"
+  start-call-text="ابدأ المحادثة مع راشد"></elevenlabs-convai>
 <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
 </body>
 </html>
