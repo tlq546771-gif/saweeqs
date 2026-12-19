@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مزرعة سويق الشعير | سويق شعير أخضر وقمح النقرة من الطائف</title>
-<meta name="description" content="مزرعة في الطائف تزرع الشعير البلدي وقمح النقرة، وتجهّز سويق الشعير الأخضر بالطريقة التقليدية: حصاد أخضر ثم سلق وتجفيف في الظل. سجّل اهتمامك أو احجز زيارة للمزرعة.">
+<meta name="description" content="سويق شعير أخضر وبر النقرة وشعير بلدي، حبًا أو طحينًا، من مزرعتنا في الطائف. سجّل للحجز المبكر قبل رمضان أو اطلب سعر الجملة.">
 <link rel="canonical" href="https://www.saweeqs.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
@@ -20,10 +20,19 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "LocalBusiness",
   "name": "مزرعة سويق الشعير",
+  "alternateName": "مزرعة شويحط",
   "url": "https://www.saweeqs.com/",
-  "areaServed": "SA"
+  "description": "مزرعة في الطائف تزرع الشعير البلدي وبر النقرة وتجهّز سويق الشعير الأخضر بالطريقة التقليدية، وتبيع الحب والطحين للأفراد وبالجملة.",
+  "hasMap": "https://maps.app.goo.gl/r35oz6xLFSjVAL4t7",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "الطائف",
+    "addressRegion": "منطقة مكة المكرمة",
+    "addressCountry": "SA"
+  },
+  "areaServed": ["الطائف", "مكة المكرمة", "جدة", "المدينة المنورة"]
 }
 </script>
 <style>
@@ -88,9 +97,10 @@ section{padding:clamp(3.5rem,9vw,6.5rem) 0}
 .hero{background:var(--field);color:#f5f1de;padding:0;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;min-height:min(86vh,720px);padding-block:3.5rem 5rem}
 .hero small{color:var(--awn);font-weight:500;font-size:1rem;display:block;margin-bottom:1rem}
-.hero h1{font-size:clamp(2.5rem,8vw,4.8rem);line-height:1.25;margin-bottom:1.3rem}
+.hero h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.25;margin-bottom:1.1rem}
 .hero h1 span{display:block;color:var(--awn)}
 .hero p{color:#d8dfcf;max-width:52ch;margin-bottom:2rem;font-size:1.1rem}
+.hero p.tagline{font-family:var(--serif);color:var(--awn);font-size:clamp(1.25rem,3.4vw,1.6rem);margin:-.4rem 0 1rem}
 .cta{display:flex;flex-wrap:wrap;gap:.8rem}
 .ears{justify-self:center;width:min(100%,380px);color:var(--awn)}
 .ears .e{transform-origin:50% 100%;transform-box:fill-box;animation:sway 2.4s ease-out 1 both}
@@ -118,6 +128,9 @@ section{padding:clamp(3.5rem,9vw,6.5rem) 0}
 .crop:last-child{padding-inline-end:0}
 .crop h3{font-size:1.9rem;margin:.9rem 0 .5rem}
 .crop p{color:#1f2b23;font-size:1rem}
+.prod-links{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.prod-links a{display:inline-flex;align-items:center;min-height:44px;padding:.35rem 1rem;border:1.5px solid var(--awn);border-radius:999px;text-decoration:none;font-size:.95rem;color:#fff}
+.prod-links a:hover{background:rgba(212,164,58,.15)}
 .tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:600;padding:.2rem .9rem;border-radius:999px;background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 .tag::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,#6f8a4a)}
 .t-grow{--c:#5d8a3a}.t-start{--c:var(--awn)}.t-prep{--c:#b5654a}
@@ -191,6 +204,8 @@ details p{padding:0 0 1.4rem;color:#1f2b23;max-width:68ch}
 form{display:grid;gap:1rem}
 label{display:grid;gap:.35rem;font-weight:600;font-size:1rem;color:var(--ink)}
 label small{font-weight:400;opacity:.8}
+label.check{display:flex;align-items:flex-start;gap:.6rem;font-weight:500}
+label.check input{width:22px;height:22px;min-height:0;margin-top:.35rem;flex:none;accent-color:var(--awn)}
 input,select,textarea{font:inherit;padding:.75rem .9rem;min-height:48px;border-radius:10px;border:1.5px solid #9aa88a;background:#fff;color:var(--ink);width:100%}
 textarea{min-height:96px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:3px solid var(--awn);border-color:var(--awn-d)}
@@ -203,6 +218,7 @@ footer{background:var(--field);color:#cdd6c4;padding:2.2rem 0 2.5rem;font-size:.
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem}
 footer b{font-family:var(--serif);font-size:1.25rem;color:#f3f0e0}
 footer a{color:var(--awn)}
+footer .foot-links{flex-basis:100%;order:3;font-size:.9rem;line-height:2.2}
 
 /* ===== النسخة الداكنة ===== */
 :root{color-scheme:dark;--ink:#ffffff;--mut:#d3dccb;--sprout:#18291f;--straw:#223a2b;--line:rgba(255,255,255,.22);--awn-d:#e6bb55}
@@ -256,7 +272,8 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
   <div class="wrap">
     <div>
       <small>محاصيل محلية من أرض الطائف</small>
-      <h1 id="h-hero">حبوب من أرض الطائف،<span>لموائد تعرف الطيب.</span></h1>
+      <h1 id="h-hero">سويق الشعير الأخضر وبر النقرة<span>من مزرعة في الطائف</span></h1>
+      <p class="tagline">حبوب من أرض الطائف، لموائد تعرف الطيب.</p>
       <p>نزرع الشعير البلدي وقمح النقرة في مزرعتنا قرب الطائف، ونجهّز سويق الشعير الأخضر بالطريقة التي يعرفها أهل المنطقة: حصاد وهو أخضر، ثم سلق وتجفيف في الظل. تابعوا موسمنا، أو تعالوا شوفوا المزرعة بأنفسكم.</p>
       <div class="cta">
         <a class="btn solid" href="#register">سجّل اهتمامك</a>
@@ -308,7 +325,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
       <article class="crop">
         <span class="tag t-prep">قيد التجهيز</span>
         <h3>سويق الشعير الأخضر</h3>
-        <p>شعير بلدي نحصده وهو أخضر قبل أن تجمد حبته، ثم نسلقه وننشره في الظل ونقلّبه حتى يجف. هذه طريقة الطائف المعروفة في تجهيز السويق. نعلن شكل الطرح والتعبئة بعد الحصاد.</p>
+        <p>شعير بلدي نحصده وهو أخضر قبل أن تجمد حبته، ثم نسلق السنابل كاملة والحب طري، وننشرها في الظل ونقلّبها حتى تجف. هذه طريقة الطائف المعروفة في تجهيز السويق. نعلن شكل الطرح والتعبئة بعد الحصاد.</p>
       </article>
       <article class="crop">
         <span class="tag t-grow">ينمو في الحقل</span>
@@ -321,6 +338,16 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
         <p>قمح محلي بدأنا زراعته في مزرعتنا. نتابع أداءه في أرضنا، وبعد الحصاد نعرّفكم على الحبة ونتائج الفرز والاستخدامات المناسبة.</p>
       </article>
     </div>
+      <nav class="prod-links" aria-label="منتجاتنا">
+      <a href="/sawiq">سويق الشعير الأخضر</a>
+      <a href="/naqra">بر النقرة</a>
+      <a href="/barley">الشعير البلدي</a>
+      <a href="/wheat-flour">طحين بر النقرة</a>
+      <a href="/barley-flour">طحين الشعير</a>
+      <a href="/wholesale">التوريد بالجملة</a>
+      <a href="/visit">زيارة المزرعة</a>
+      <a href="/blog/sawiq-vs-talbina">الفرق بين السويق والتلبينة</a>
+    </nav>
   </div>
 </section>
 
@@ -338,8 +365,8 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
     <h3 class="sub-h">كيف نجهّز السويق الأخضر؟</h3>
     <ol class="steps">
       <li><h3>الحصاد وهو أخضر</h3><p>نحصد الشعير مبكرًا وحبته ما زالت لبنية طرية، قبل أن تجمد وتصفرّ.</p></li>
-      <li><h3>السلق</h3><p>نسلق الحب بالماء حتى ينضج، وهي الخطوة التي تعطي السويق طعمه المعروف.</p></li>
-      <li><h3>النشر في الظل</h3><p>ننشره في الظل بعيدًا عن الشمس المباشرة ليحافظ على لونه المائل للأخضر.</p></li>
+      <li><h3>السلق</h3><p>نسلق السنابل الخضراء كاملة بالماء والحب طري، وهي الخطوة التي تعطي السويق طعمه المعروف.</p></li>
+      <li><h3>النشر في الظل</h3><p>ننشر السنابل في الظل بعيدًا عن الشمس المباشرة ليحافظ على لونه المائل للأخضر.</p></li>
       <li><h3>التقليب حتى يجف</h3><p>نقلّبه باستمرار حتى يجف تمامًا، ثم نجمعه للتعبئة.</p></li>
     </ol>
   </div>
@@ -423,7 +450,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
     <div class="acc">
       <details open>
         <summary>السويق عندنا</summary>
-        <p>شعير يُحصد وهو أخضر، ثم يُسلق ويُجفف في الظل مع التقليب. يُعرف في الطائف أيضًا باسم «المطبوخ»، ولونه مائل للأخضر وطعمه مختلف عن الشعير الناضج.</p>
+        <p>شعير يُحصد وهو أخضر، ثم تُسلق سنابله كاملة والحب طري، ويُجفف في الظل مع التقليب. يُعرف في الطائف أيضًا باسم «المطبوخ»، ولونه مائل للأخضر وطعمه مختلف عن الشعير الناضج.</p>
       </details>
       <details>
         <summary>التلبينة</summary>
@@ -435,6 +462,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
       </details>
     </div>
     <p class="warn" role="note">تنبيه غذائي: الشعير يحتوي على الغلوتين، لذلك لا يناسب المصابين بالداء الزلاقي (السيلياك).</p>
+    <p style="margin-top:1.2rem"><a class="btn ghost" href="/blog/sawiq-vs-talbina">اقرأ الفرق بالتفصيل</a></p>
     <p class="small">الأسعار والأحجام والكميات تحدد بعد الحصاد والفرز.</p>
   </div>
 </section>
@@ -442,8 +470,8 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
 <section class="reg" id="register" style="background:var(--straw)" aria-labelledby="h-reg">
   <div class="wrap">
     <div>
-      <h2 id="h-reg">سجّل اهتمامك قبل فتح الطلبات</h2>
-      <p class="lead">اترك بياناتك ونتواصل معك عند اكتمال الحصاد وإعلان الكميات والأسعار. التسجيل لا يعني التزامًا بالشراء، ولا حجز كمية مضمونة.</p>
+      <h2 id="h-reg">اطلب حجزًا مبدئيًا من محصول شويحط</h2>
+      <p class="lead">اختر المنتج واذكر مدينتك والكمية التقريبية إذا تعرفها. أرسل طلبك لأحمد على واتساب. ما فيه دفع الآن، والطلب ما يضمن كمية أو موعد. نرد عليك بالتوفر والسعر قبل تأكيد الحجز، وإذا ما توفّر نبلّغك.</p>
     </div>
     <div>
       <form id="form" novalidate>
@@ -466,6 +494,8 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
             <option>سويق الشعير الأخضر</option>
             <option>الشعير البلدي</option>
             <option>قمح النقرة (البر)</option>
+            <option>طحين بر النقرة</option>
+            <option>طحين الشعير</option>
             <option>أكثر من منتج</option>
           </select>
         </label>
@@ -475,8 +505,9 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
         <label>ملاحظات <small>(اختياري)</small>
           <textarea name="note"></textarea>
         </label>
-        <button class="btn solid" type="submit">أرسل طلب التسجيل عبر واتساب</button>
-        <p class="privacy">بياناتك تُرسل في رسالة واتساب منك إلينا مباشرة، ولا تُحفظ في الموقع، ونستخدمها فقط للتواصل معك بخصوص طلبك.</p>
+        <label class="check"><input type="checkbox" name="alert" value="1"> <span>أبغى تنبيهًا على واتساب إذا توفر المنتج اللي اخترته.</span></label>
+        <button class="btn solid" type="submit">أرسل طلب الحجز عبر واتساب</button>
+        <p class="privacy">بياناتك تُرسل في رسالة واتساب منك إلينا مباشرة، ولا تُحفظ في الموقع، ونستخدمها فقط للتواصل معك بخصوص طلبك. <a href="/privacy">سياسة الخصوصية</a></p>
         <p class="privacy" style="margin-top:.6rem">عندك سؤال قبل؟ كلّم <b>راشد</b>، مساعدنا الصوتي، من الزر اللي في زاوية الشاشة.</p>
       </form>
       <div class="msg" id="msg" role="status" aria-live="polite"></div>
@@ -489,7 +520,8 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
 <footer>
   <div class="wrap">
     <div><b>مزرعة سويق الشعير</b><br>مزرعة شويحط · الطائف<br>الزيارة: 3 – 5 مساءً بموعد مسبق</div>
-    <div><a href="https://maps.app.goo.gl/r35oz6xLFSjVAL4t7" target="_blank" rel="noopener">موقع المزرعة على الخريطة</a><br>© <span id="yr">2026</span> مزرعة سويق الشعير</div>
+    <nav aria-label="صفحات الموقع" class="foot-links"><a href="/sawiq">سويق الشعير</a> · <a href="/naqra">بر النقرة</a> · <a href="/barley">الشعير البلدي</a> · <a href="/wheat-flour">طحين بر النقرة</a> · <a href="/barley-flour">طحين الشعير</a> · <a href="/wholesale">الجملة</a> · <a href="/visit">زيارة المزرعة</a> · <a href="/blog/sawiq-vs-talbina">السويق والتلبينة</a> · <a href="/privacy">الخصوصية</a></nav>
+    <div><a href="https://maps.app.goo.gl/r35oz6xLFSjVAL4t7" target="_blank" rel="noopener">موقع المزرعة على الخريطة</a><br><a href="#" data-consent-open hidden>إعدادات الإعلانات</a><br>© <span id="yr">2026</span> مزرعة سويق الشعير</div>
   </div>
 </footer>
 
@@ -549,6 +581,7 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
 
   function openWA(text, box, okTitle){
     var url='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
+    if(window.saweeqsTrack) window.saweeqsTrack('whatsapp_click');
     box.className='msg show';
     box.innerHTML='<b></b><p style="margin-top:.4rem">نحوّلك الآن إلى واتساب. اضغط «إرسال» داخل المحادثة عشان يوصلنا طلبك. إذا ما انفتح واتساب، اضغط الزر:</p>'+
       '<a class="btn ghost" style="margin-top:.8rem"></a>';
@@ -578,7 +611,7 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
 
     var text=
       'السلام عليكم،\n'+
-      'طلب تسجيل اهتمام - مزرعة سويق الشعير\n'+
+      'طلب حجز مبدئي - مزرعة سويق الشعير\n'+
       '━━━━━━━━━━\n'+
       'الاسم: '+name+'\n'+
       'المدينة: '+city+'\n'+
@@ -587,8 +620,9 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
       'الكمية التقريبية: '+(qty||'غير محددة')+'\n'+
       'ملاحظات: '+(note||'لا يوجد')+'\n'+
       '━━━━━━━━━━\n'+
-      'أرجو التواصل معي عند فتح الطلبات.';
-    openWA(text, box, 'تم تجهيز رسالتك.');
+      'أعرف إن الطلب مبدئي وما فيه دفع الآن، وأنتظر ردكم بالتوفر والسعر.'+
+      (d.get('alert') ? '\nأبغى تنبيهًا على واتساب إذا توفر المنتج.' : '');
+    openWA(text, box, 'تم تجهيز رسالة الحجز.');
   });
 
   /* نموذج حجز الزيارة */
@@ -616,6 +650,7 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
   });
 })();
 </script>
+<script src="/assets/consent.js" defer></script>
 <!-- راشد: المساعد الصوتي للمزرعة (ElevenLabs) -->
 <elevenlabs-convai agent-id="agent_0401m9tsgkr6e8evf2drbv56xp9p"
   avatar-orb-color-1="#d4a43a"
