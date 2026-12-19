@@ -247,6 +247,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
   *{transition:none!important}
 }
 </style>
+<script src="/assets/ga.js" async></script>
 </head>
 <body>
 
@@ -272,7 +273,7 @@ input,select,textarea{background:#f4f6ec;color:#08120b;border-color:rgba(255,255
   <div class="wrap">
     <div>
       <small>محاصيل محلية من أرض الطائف</small>
-      <h1 id="h-hero">سويق الشعير الأخضر وبر النقرة<span>من مزرعة في الطائف</span></h1>
+      <h1 id="h-hero">سويق الشعير الأخضر وبر النقرة <span>من مزرعة في الطائف</span></h1>
       <p class="tagline">حبوب من أرض الطائف، لموائد تعرف الطيب.</p>
       <p>نزرع الشعير البلدي وقمح النقرة في مزرعتنا قرب الطائف، ونجهّز سويق الشعير الأخضر بالطريقة التي يعرفها أهل المنطقة: حصاد وهو أخضر، ثم سلق وتجفيف في الظل. تابعوا موسمنا، أو تعالوا شوفوا المزرعة بأنفسكم.</p>
       <div class="cta">
@@ -579,7 +580,8 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
     vDate.appendChild(o);
   }
 
-  function openWA(text, box, okTitle){
+  function openWA(text, box, okTitle, leadType){
+    if(window.saweeqsGA) window.saweeqsGA('generate_lead', {lead_type: leadType, transport_type: 'beacon'});
     var url='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(text);
     if(window.saweeqsTrack) window.saweeqsTrack('whatsapp_click');
     box.className='msg show';
@@ -622,7 +624,7 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
       '━━━━━━━━━━\n'+
       'أعرف إن الطلب مبدئي وما فيه دفع الآن، وأنتظر ردكم بالتوفر والسعر.'+
       (d.get('alert') ? '\nأبغى تنبيهًا على واتساب إذا توفر المنتج.' : '');
-    openWA(text, box, 'تم تجهيز رسالة الحجز.');
+    openWA(text, box, 'تم تجهيز رسالة الحجز.', 'register');
   });
 
   /* نموذج حجز الزيارة */
@@ -646,7 +648,7 @@ var FARM_LNG        = "";               /* خط الطول، مثال: 40.123456
       'ملاحظات: '+(note||'لا يوجد')+'\n'+
       '━━━━━━━━━━\n'+
       'أرجو تأكيد الموعد.';
-    openWA(text, vbox, 'تم تجهيز طلب الزيارة.');
+    openWA(text, vbox, 'تم تجهيز طلب الزيارة.', 'visit');
   });
 })();
 </script>
